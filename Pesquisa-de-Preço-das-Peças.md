@@ -21,13 +21,13 @@ Realizar uma pesquisa detalhada sobre o **ESP32**, incluindo modelos disponívei
 
 ## Modelo Recomendado
 
-### **ESP32 Doit DevKit com ESP32-WROOM-32**
+**ESP32 Doit DevKit com ESP32-WROOM-32**
 **Fornecedor:** Mercado Livre – [Caef Eletronics](https://www.mercadolivre.com.br/esp32-doit-devkit-com-esp32-wroom-32/p/MLB28251016)  
 **Preço Médio:** R$ 43  
 **Tempo de Entrega:** 3 a 7 dias úteis (Brasil)  
 **Avaliação:** 4.8 (873 avaliações)  
 
-#### Especificações Técnicas:
+Especificações Técnicas:
 - **Arquitetura:** Dual-core Xtensa 32-bit LX6, até 240 MHz  
 - **GPIOs disponíveis:** 30 pinos de E/S  
 - **Memória:** 4 MB Flash, 520 KB RAM, 448 KB ROM  
