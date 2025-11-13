@@ -1,4 +1,8 @@
-Desenvolvimento de uma **lixeira inteligente de rua** equipada com sensores capazes de **monitorar o nível de lixo** e **enviar os dados para uma plataforma IoT**, otimizando **rotas de coleta urbana** e reduzindo custos operacionais. A lixeira realiza medições periódicas do **nível de resíduos** por meio de um **sensor ultrassônico**. Os dados são processados pelo **microcontrolador STM32WL**, que transmite via **rede LoRaWAN** para um **gateway urbano**. Do gateway, as informações seguem para a **plataforma IoT** (dashboard web) que exibe indicadores de ocupação, envia alertas de coleta e armazena histórico para análise.
+Desenvolvimento de uma **lixeira inteligente de rua** equipada com sensores capazes de **monitorar o nível de lixo** e **enviar os dados para uma plataforma IoT**, otimizando **rotas de coleta urbana** e reduzindo custos operacionais. 
+
+A lixeira realiza medições periódicas do **nível de resíduos** por meio de um **sensor ultrassônico**. 
+Os dados são processados pelo **microcontrolador STM32WL**, que transmite via **rede LoRaWAN** para um **gateway urbano**. 
+Do gateway, as informações seguem para a **plataforma IoT** (dashboard web) que exibe indicadores de ocupação, envia alertas de coleta e armazena histórico para análise.
 
 O projeto foi estruturado em duas fases:
 - **Protótipo acadêmico:** validação do conceito com componentes acessíveis, fornecidos pela faculdade (ESP32 + Wi-Fi).  
