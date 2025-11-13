@@ -156,7 +156,7 @@ O projeto SOLIDBITS desenvolveu **lixeiras inteligentes** capazes de analisar o 
 O sistema utiliza **sensores ultrassônicos, de carga e de temperatura/umidade**, controlados por um **Arduino Uno** e conectados à internet por meio de um **módulo ESP8266**. Os dados são transmitidos via **protocolo MQTT** e visualizados em **dashboards interativas** desenvolvidas em Angular.
 
 **Lixeira real / Protótipo físico / Simulação:**  
-Protótipo físico com montagem completa de sensores e comunicação IoT.
+Lixeira real com montagem completa de sensores e comunicação IoT.
 
 **Sensores e microcontroladores utilizados:**
 - **Microcontrolador:** 1x Arduino Uno.
