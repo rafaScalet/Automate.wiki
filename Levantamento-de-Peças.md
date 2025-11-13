@@ -1,4 +1,3 @@
-## Objetivo Geral
 Desenvolver uma **lixeira inteligente de rua** equipada com sensores capazes de **monitorar o nível de lixo** e **enviar os dados para uma plataforma IoT**, otimizando **rotas de coleta urbana** e reduzindo custos operacionais.
 
 A lixeira realiza medições periódicas do **nível de resíduos** por meio de um **sensor ultrassônico**.  
