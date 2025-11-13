@@ -1,9 +1,7 @@
-
 ## Objetivo
 Realizar uma pesquisa detalhada sobre o **ESP32**, incluindo modelos disponíveis, preços e locais de compra, para definir qual versão será utilizada no protótipo do sistema IoT do projeto **Lixeira Inteligente**.
 
 ## Modelos Pesquisados
-
 | Modelo | GPIOs | Conectividade | Memória Flash / RAM | Recursos Extras | Preço Médio (BRL) | Fonte / Loja |
 |:--------|:------:|:----------------:|:------------------:|:------------------|:-----------------:|:--------------|
 | **ESP32 DevKit V1 (Doit)** | ~30 pinos (varia conforme placa) | Wi-Fi 2.4GHz + BT 4.2 BLE | 4 MB Flash / ~520 KB SRAM | Dual-core 240 MHz, suporte a ADC, PWM, SPI, I²C, UART | **R$ 40 – 60** | [Mercado Livre](https://www.mercadolivre.com.br/esp32-doit-devkit-com-esp32-wroom-32/p/MLB28251016), [RoboCore](https://www.robocore.net/wifi/esp32-wifi-bluetooth?srsltid=AfmBOoq3g0UOQ5jTLLaYFRIAkAOL1pvaeZSpCD1bvU67K7uf03kfP2ZVGlA) |
@@ -13,7 +11,6 @@ Realizar uma pesquisa detalhada sobre o **ESP32**, incluindo modelos disponívei
 | **ESP32-WROVER-B** | ~30 pinos | Wi-Fi 2.4GHz + BT 4.2 BLE | 16 MB Flash / 8 MB PSRAM | Maior memória e desempenho gráfico, ideal para aplicações visuais | **R$ 120 – 160** | [UsaInfo](https://www.usinainfo.com.br/esp32/esp32-wrover-b-wi-fi-e-bluetooth-espressif-ab195-8576.html?srsltid=AfmBOoqgHVsH0UUpRwEUCvJiZtDEUb5CjjwfRzIFUdJPqrE--SeqKWuYaTw) |
 
 ## Análise Comparativa
-
 - **Custo-benefício:** o **ESP32 DevKit V1 (Doit)** é o modelo mais equilibrado, com preço acessível, ampla documentação e suporte completo à maioria dos sensores IoT.  
 - **Desempenho:** o **ESP32-S3** é o mais poderoso, porém voltado a aplicações com IA ou processamento de imagem.  
 - **Conectividade externa:** o **ESP32-WROOM-32U** é ideal para ambientes abertos, graças à antena externa.  
@@ -40,12 +37,8 @@ Especificações Técnicas:
 
 ## Justificativa Técnica
 O **ESP32 DevKit V1 (Doit)** foi escolhido por oferecer:
-- **Excelente custo-benefício** (menor preço entre as opções completas);
-- **Ampla compatibilidade** com sensores usados no projeto (ultrassônico, DHT22, MQ-135, servo motor etc.);
+- **Excelente custo-benefício**;
+- **Ampla compatibilidade** com sensores usados no projeto;
 - **Suporte consolidado** na comunidade e fácil integração com o ambiente Arduino IDE;
 - **Documentação extensa** e grande disponibilidade em lojas nacionais;
 - **Desempenho adequado** para coleta, processamento e envio de dados via Wi-Fi.
-
-## Conclusão
-Após a análise comparativa, o modelo **ESP32 Doit DevKit com ESP32-WROOM-32** foi definido como **a melhor opção para o protótipo**.  
-Ele oferece **boa performance**, **baixo custo**, **grande disponibilidade no Brasil** e **compatibilidade total** com os sensores e atuadores planejados no projeto IoT.
