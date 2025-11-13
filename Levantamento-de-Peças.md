@@ -24,7 +24,7 @@ O objetivo dessa fase é **comprovar o funcionamento básico** da medição e co
 | **ESP32 DevKit V1** | Microcontrolador principal com Wi-Fi integrado | Total | Simples de programar, com Wi-Fi e Bluetooth integrados; ideal para validação do conceito. | [ESP32 DevKit](https://www.espressif.com/en/products/devkits/esp32-devkitc/overview) |
 | **Sensor Ultrassônico HC-SR04** | Mede distância do lixo até a tampa | Compatível via GPIO | Baixo custo e boa precisão para testes em bancada. | [HC-SR04 Datasheet](https://cdn.sparkfun.com/datasheets/Sensors/Proximity/HCSR04.pdf) |
 | **Protoboard + Jumpers** | Conexões de teste | Universal | Facilita montagem sem solda. | [Protoboard 830 pontos](https://www.filipeflop.com/produto/protoboard-830-pontos/) |
-| **Fonte 5V / 2A (ou USB-C)** | Alimentação do circuito | Compatível via VIN ou USB-C | Estável e segura para o ESP32, pode ser ligada no PC. | [Fonte 5V](https://www.baudaeletronica.com.br/fonte-5v-2a.html) |
+| **Fonte 5V / 2A (ou USB-C)** | Alimentação do circuito | Compatível via VIN ou USB-C | Estável e segura para o ESP32, pode ser ligada no PC. | [Fonte 5V](https://www.zandomax.com.br/fonte-alimentacao-5v-2a-21-x-55mm-mb52098-mbtech-3130-2) |
 
 ## Versão de Produção
 Na versão voltada à implantação urbana, o foco é **robustez, baixo consumo e comunicação de longo alcance**, mantendo a simplicidade do conceito inicial.
@@ -32,10 +32,9 @@ Na versão voltada à implantação urbana, o foco é **robustez, baixo consumo 
 | Componente | Função | Justificativa Técnica | Compatibilidade STM32WL | Link |
 |-------------|---------|------------------------|---------------------------|------|
 | **STM32WL** | Microcontrolador principal com LoRa integrado | Ideal para aplicações IoT de baixo consumo e longo alcance. | Total | [STM32WL – STMicroelectronics](https://www.st.com/en/microcontrollers-microprocessors/stm32wl-series.html) |
-| **Sensor Ultrassônico JSN-SR04T (V3)** | Mede o nível de lixo | Sonda selada (IP67), resistente à umidade e poeira. Excelente custo-benefício para ambientes externos. | Compatível via GPIO (Trigger/Echo) | [JSN-SR04T](https://www.eletrogate.com/sensor-ultrassonico-waterproof-jsn-sr04t-v3-0?srsltid=AfmBOopdRV2owb8rGVrOPPex1e9iyYCKyFDpg77MlgN7bkiAIpKZ3KRu) |
-| **Fonte AC→DC 5V (ligação no poste)** | Alimentação contínua | Converte energia da iluminação pública em 5V DC; fornece energia estável ao sistema. | — | [Fonte 5V Industrial](https://www.baudaeletronica.com.br/fonte-chaveada-5v-3a.html) |
-| **Carcaça IP67 metálica ou ABS industrial** | Proteção mecânica | Garante estanqueidade contra chuva e poeira; necessária para eletrônica exposta. | — | [Gabinete IP67](https://www.farnell.com/datasheets/1910734.pdf) |
-| **Antena LoRa externa (SMA/u.FL)** | Comunicação | Amplia o alcance do sinal LoRa e reduz interferências. | — | [Antena LoRa](https://www.eletrogate.com/antena-lora-915mhz-sma) |
+| **Sensor Ultrassônico JSN-SR04T (V3)** | Mede o nível de lixo | Sonda selada (IP67), resistente à umidade e poeira. Excelente custo-benefício para ambientes externos. | Compatível via GPIO (Trigger/Echo) | [JSN-SR04T](https://www.eletrogate.com/sensor-de-distancia-ultrassonico-jsn-sr04t-a-prova-dagua-modulo?srsltid=AfmBOoobua8N08QvkMsoNbBYuR8NjF3UpuPgjRfWTI3uKRd4VdK_LWUX) |
+| **Carcaça IP67 metálica** | Proteção mecânica | Garante estanqueidade contra chuva e poeira; necessária para eletrônica exposta. | — | [Gabinete IP67](https://www.okw.com/pt/Produtos/Caixas-IP65-IP66-IP67.htm) |
+| **Antena LoRa externa (SMA/u.FL)** | Comunicação | Amplia o alcance do sinal LoRa e reduz interferências. | — | [Antena LoRa](https://www.usinainfo.com.br/transmissores-e-receptores/antena-lora-433mhz-3dbi-cabo-pigtail-uflipx1-2mm-com-conector-sma-femea-5600.html?srsltid=AfmBOoo12VJeMBcyPN-txoM8mE3tg7XcG2hlF-QccFX3LSI8eoKi9bqH) |
 
 ## Comparativo de Sensores para Produção
 | Modelo | Tipo | Proteção | Alcance | Precisão | Custo (BRL) | Indicação |
