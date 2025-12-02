@@ -15,5 +15,5 @@ Escolhemos este protocolo (ao invés do MQTT), pois são informações que serã
 
 # Processamento e Aplicação
 
-Usaremos o Firebase como plataforma de nuvem, onde será hospedado nosso banco de dados (Realtime Database). O ESP32 fará conexão direta com o firebase, enviando as informações para ele via HTTP. Estas informações serão consumidas por uma aplicação react hospedada na AWS.
+Usaremos o Firebase como plataforma de nuvem, onde será hospedado nosso banco de dados (Realtime Database), escolhemos ele por conta de suas features pré-prontas, como autenticação e um banco de dados em realtime, muito útil para projetos IoT. O ESP32 fará conexão direta com o firebase, enviando as informações para ele via HTTP. Estas informações serão consumidas por uma aplicação react hospedada na AWS.
 
