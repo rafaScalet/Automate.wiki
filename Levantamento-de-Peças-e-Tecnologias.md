@@ -1,7 +1,7 @@
 Desenvolvimento de uma **lixeira inteligente de rua** equipada com sensores capazes de **monitorar o nível de lixo** e **enviar os dados para uma plataforma IoT**, otimizando **rotas de coleta urbana** e reduzindo custos operacionais. 
 
 A lixeira realiza medições periódicas do **nível de resíduos** por meio de um **sensor ultrassônico**. 
-Os dados são processados pelo **microcontrolador STM32WL**, que transmite via **rede LoRaWAN** para um **gateway urbano**. 
+Os dados são processados pelo **microcontrolador STM32WL**, que transmite via **rede Wi-Fi** para um **gateway urbano**. 
 Do gateway, as informações seguem para a **plataforma IoT** (dashboard web) que exibe indicadores de ocupação, envia alertas de coleta e armazena histórico para análise.
 
 O projeto foi estruturado em duas fases:
@@ -48,16 +48,14 @@ Na versão voltada à implantação urbana, o foco é **robustez, baixo consumo 
 - **Proteção IP67:** significa resistência total à poeira e à imersão temporária em água, essencial para ambientes externos.  
 - **GPIOs:** pinos digitais de entrada e saída usados para acionar sensores e ler dados diretamente do microcontrolador.  
 - **ADC interno:** módulo do STM32WL que converte sinais analógicos em valores digitais.  
-- **Antena externa:** melhora o alcance LoRa, essencial em ruas e praças.  
 - **Fonte AC→DC:** aproveita a rede elétrica do poste, eliminando necessidade de baterias.  
 - **Bateria Li-Ion (opcional):** pode ser adicionada como backup para curto prazo em falhas de energia.  
 
 ## Comunicação e Backend
-- **Protocolo:** LoRaWAN.  
+- **Protocolo:** Wi-Fi e HTTP.
 - **Topologia:** estrela (várias lixeiras → 1 gateway).  
-- **Gateway:** recebe os dados e envia via MQTT/HTTP ao servidor.  
-- **Servidor IoT:** The Things Stack ou ChirpStack.  
-- **Banco de Dados:** InfluxDB (telemetria) + PostgreSQL (metadados).  
+- **Gateway:** recebe os dados e envia via HTTP ao servidor.  
+- **Banco de Dados:** Firebase.
 - **Dashboard:** React + Mapbox (mapa, níveis, alertas).  
 
 ## Sugestões Futuras
