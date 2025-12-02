@@ -7,13 +7,13 @@
 # Rede
 
 ## Protocolo Wi-Fi
-Escolhemos ele ao invés do LoRaWan, pois o ESP32 já vem com ele embutido, e não iriamos nos beneficiar de um módulo LoRaWAN numa smart city.
+Escolhemos ele ao invés do LoRaWAN, pois o ESP32 já vem com ele embutido, e não iriamos nos beneficiar de um módulo LoRaWAN numa smart city.
 
-## Protocolo HTTP
+## Protocolo HTTP e WebSocket
 
-Escolhemos este protocolo (ao invés do MQTT), pois são informações que serão consumidas por outros sistemas, como nossa página Web, e não com outros componentes IoT
+O protocolo HTTP será usado por nosso ESP32 para enviar as informações captadas pelos sensores diretamente para o nosso realtime database no Firebase, enquanto o WebSocket será utilizado por nosso frontend para receber as informações do Firebase, assim, mantendo a UI atualizada sem a necessidade de um botão "recarregar".
 
 # Processamento e Aplicação
 
-Usaremos o Firebase como plataforma de nuvem, onde será hospedado nosso banco de dados (Realtime Database), escolhemos ele por conta de suas features pré-prontas, como autenticação e um banco de dados em realtime, muito útil para projetos IoT. O ESP32 fará conexão direta com o firebase, enviando as informações para ele via HTTP. Estas informações serão consumidas por uma aplicação react hospedada na AWS.
+Usaremos o Firebase como plataforma de nuvem, onde será hospedado nosso banco de dados (Realtime Database), escolhemos ele por conta de suas features pré-prontas, como autenticação e um banco de dados em realtime, muito útil para projetos IoT. O ESP32 fará conexão direta com o Firebase, enviando as informações para ele via HTTP. Estas informações serão consumidas por uma aplicação react hospedada na AWS.
 
