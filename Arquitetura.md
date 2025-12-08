@@ -22,11 +22,11 @@ Usaremos o Firebase como plataforma de nuvem, onde será hospedado nosso banco d
 Cada sensor (definido para teste) está ligado na seguinte porta:
 
 - Lixeira0:
- - trig: 13
- - echo: 12
+  - trig: 13
+  - echo: 12
 - Lixeira1:
- - trig: 14
- - echo: 27
+  - trig: 14
+  - echo: 27
 - Lixeira2:
- - trig: 26
- - echo: 34
+  - trig: 26
+  - echo: 34
