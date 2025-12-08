@@ -17,3 +17,16 @@ O protocolo HTTP será usado por nosso ESP32 para enviar as informações captad
 
 Usaremos o Firebase como plataforma de nuvem, onde será hospedado nosso banco de dados (Realtime Database), escolhemos ele por conta de suas features pré-prontas, como autenticação e um banco de dados em realtime, e por não ser necessário o uso do protocólo MQTT, muito útil para projetos IoT. O ESP32 fará conexão direta com o Firebase, enviando as informações para ele via HTTP. Estas informações serão consumidas por uma aplicação react hospedada na AWS.
 
+# ESP32
+
+Cada sensor (definido para teste) está ligado na seguinte porta:
+
+- Lixeira0:
+ - trig: 13
+ - echo: 12
+- Lixeira1:
+ - trig: 14
+ - echo: 27
+- Lixeira2:
+ - trig: 26
+ - echo: 34
